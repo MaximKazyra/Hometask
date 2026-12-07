@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/MaximKazyra/Home-tasks/static/css/main.073c9b0a.css",
-    "main.js": "/MaximKazyra/Home-tasks/static/js/main.b1504796.js",
-    "static/js/787.177e23c2.chunk.js": "/MaximKazyra/Home-tasks/static/js/787.177e23c2.chunk.js",
-    "index.html": "/MaximKazyra/Home-tasks/index.html",
-    "main.073c9b0a.css.map": "/MaximKazyra/Home-tasks/static/css/main.073c9b0a.css.map",
-    "main.b1504796.js.map": "/MaximKazyra/Home-tasks/static/js/main.b1504796.js.map",
-    "787.177e23c2.chunk.js.map": "/MaximKazyra/Home-tasks/static/js/787.177e23c2.chunk.js.map"
+    "main.css": "/MaximKazyra/homework-front-main/static/css/main.073c9b0a.css",
+    "main.js": "/MaximKazyra/homework-front-main/static/js/main.9dfb133c.js",
+    "static/js/787.177e23c2.chunk.js": "/MaximKazyra/homework-front-main/static/js/787.177e23c2.chunk.js",
+    "index.html": "/MaximKazyra/homework-front-main/index.html",
+    "main.073c9b0a.css.map": "/MaximKazyra/homework-front-main/static/css/main.073c9b0a.css.map",
+    "main.9dfb133c.js.map": "/MaximKazyra/homework-front-main/static/js/main.9dfb133c.js.map",
+    "787.177e23c2.chunk.js.map": "/MaximKazyra/homework-front-main/static/js/787.177e23c2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.073c9b0a.css",
-    "static/js/main.b1504796.js"
+    "static/js/main.9dfb133c.js"
   ]
 }
